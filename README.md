@@ -13,4 +13,4 @@ Excel raporu
 Yönetici hesap ayarları (ad, kullanıcı adı, şifre)
 Kullanılan Teknolojiler
 
-Python · PyQt5 · Qt Designer · MongoDB · openpyxl · requests
+Python · PyQt5 · Qt Designer · MongoDB · openpyxl · 
